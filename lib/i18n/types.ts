@@ -1,0 +1,125 @@
+export type ServiceCopy = {
+  title: string;
+  summary: string;
+  description: string;
+  benefits: string[];
+  technologies: string[];
+  useCases: string[];
+};
+
+export type ProjectCopy = {
+  industry: string;
+  summary: string;
+  challenge: string;
+  solution: string;
+  services: string;
+};
+
+export type Dictionary = {
+  metaTitle: string;
+  metaDescription: string;
+  skip: string;
+  kicker: string;
+  nav: {
+    home: string;
+    services: string;
+    solutions: string;
+    projects: string;
+    about: string;
+    contact: string;
+  };
+  hero: {
+    title: string;
+    text: string;
+    line: string;
+    primary: string;
+    secondary: string;
+  };
+  facts: { value: string; label: string }[];
+  servicesHome: { title: string; text: string; link: string };
+  projectsHome: { eyebrow: string; title: string; text: string; all: string };
+  why: { eyebrow: string; title: string; points: { title: string; text: string }[] };
+  process: { eyebrow: string; title: string; steps: { title: string; text: string }[] };
+  engagement: { eyebrow: string; title: string; text: string; models: { title: string; text: string; fit: string }[] };
+  faq: { eyebrow: string; title: string; items: { question: string; answer: string }[] };
+  cta: { title: string; text: string; label: string };
+  footer: { blurb: string; navigate: string; services: string; contact: string };
+  servicesPage: { eyebrow: string; title: string; text: string };
+  serviceDetail: { back: string; changes: string; shows: string; technologies: string; quote: string; quoteText: string };
+  solutionsPage: { eyebrow: string; title: string; text: string; fits: string; involves: string };
+  solutions: { title: string; summary: string; body: string; fits: string[] }[];
+  projectsPage: { eyebrow: string; title: string; text: string; filters: Record<string, string>; empty: string; note: string };
+  projectDetail: {
+    back: string;
+    industry: string;
+    category: string;
+    reference: string;
+    notLinked: string;
+    provisional: string;
+    notFiled: string;
+    challenge: string;
+    solution: string;
+    services: string;
+    technologies: string;
+    gallery: string;
+    pending: string;
+    discuss: string;
+  };
+  about: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    note: string;
+    visionLabel: string;
+    vision: string;
+    missionLabel: string;
+    mission: string;
+    approachLabel: string;
+    approach: string;
+    approachNote: string;
+    expertise: string;
+    expertiseText: string;
+    commitment: string;
+    commitments: { title: string; text: string }[];
+  };
+  contact: {
+    eyebrow: string;
+    title: string;
+    text: string;
+    fullName: string;
+    email: string;
+    company: string;
+    phone: string;
+    service: string;
+    servicePlaceholder: string;
+    budget: string;
+    budgetPlaceholder: string;
+    budgetUndefined: string;
+    budgetUnder: string;
+    budgetAbove: string;
+    message: string;
+    hint: string;
+    send: string;
+    sending: string;
+    successTitle: string;
+    successBody: string;
+    again: string;
+    orEmail: string;
+    notConfigured: string;
+    emailLabel: string;
+    phoneLabel: string;
+    studio: string;
+    errors: {
+      fullName: string;
+      email: string;
+      company: string;
+      phone: string;
+      service: string;
+      budget: string;
+      message: string;
+    };
+  };
+  notFound: { code: string; title: string; text: string; back: string };
+  services: Record<string, ServiceCopy>;
+  projects: Record<string, ProjectCopy>;
+};
