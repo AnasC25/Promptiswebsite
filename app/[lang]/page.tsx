@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { ClientLogos } from "@/components/sections/client-logos";
+import { TechStack } from "@/components/sections/tech-stack";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { services } from "@/lib/data/services";
@@ -62,6 +63,17 @@ async function Home({ params }: { params: Promise<Params> }) {
               );
             })}
           </ul>
+        </Container>
+      </section>
+      <section className="border-t border-line bg-[#f7f8fb]">
+        <Container className="py-20 md:py-28">
+          <div className="grid items-end gap-6 lg:grid-cols-12">
+            <h2 className="text-[clamp(2.2rem,4vw,3.4rem)] leading-none tracking-[-0.04em] text-[#142033] lg:col-span-7">
+              {dict.stack.title}
+            </h2>
+            <p className="max-w-md text-sm leading-6 text-muted lg:col-span-5">{dict.stack.text}</p>
+          </div>
+          <TechStack />
         </Container>
       </section>
       <section className="border-t border-line">

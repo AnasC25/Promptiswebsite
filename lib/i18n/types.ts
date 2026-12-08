@@ -37,6 +37,7 @@ export type Dictionary = {
   };
   facts: { value: string; label: string }[];
   servicesHome: { title: string; text: string; link: string };
+  stack: { title: string; text: string };
   projectsHome: { eyebrow: string; title: string; text: string; all: string };
   why: { eyebrow: string; title: string; points: { title: string; text: string }[] };
   process: { eyebrow: string; title: string; steps: { title: string; text: string }[] };

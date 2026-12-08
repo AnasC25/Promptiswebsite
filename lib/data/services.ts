@@ -78,7 +78,7 @@ export const services: Service[] = [
       "Automations that follow how the company already sells and delivers.",
       "A rollout paced so teams can adopt the system, not work around it.",
     ],
-    technologies: ["Odoo", "PostgreSQL", "Python"],
+    technologies: ["Odoo", "n8n", "Python"],
     useCases: [
       "Moving core operations onto Odoo",
       "Connecting an online store or custom software to the back office",
@@ -116,7 +116,7 @@ export const services: Service[] = [
       "Hosting choices explained in cost and risk, not only in tools.",
       "Backups and monitoring agreed before they are needed.",
     ],
-    technologies: ["AWS", "Docker", "Terraform"],
+    technologies: ["AWS", "Azure", "Docker"],
     useCases: [
       "Moving a site or product onto managed cloud infrastructure",
       "Putting a repeatable build and release process in place",
@@ -154,7 +154,7 @@ export const services: Service[] = [
       "A visual system that can extend across site, product, and materials.",
       "Design decisions that engineering can implement without reinterpretation.",
     ],
-    technologies: ["Figma", "Adobe Illustrator", "Adobe Photoshop"],
+    technologies: ["Figma", "Adobe Illustrator", "Adobe Photoshop", "Framer"],
     useCases: [
       "A product that needs to be designed before it is built",
       "A brand that no longer matches the quality of the company",
@@ -172,7 +172,7 @@ export const services: Service[] = [
       "Known models, connected to the company’s data and tools.",
       "A boundary: what the system does, and what it leaves to a person.",
     ],
-    technologies: ["OpenAI", "Claude", "Gemini"],
+    technologies: ["OpenAI", "Claude", "Gemini", "Mistral"],
     useCases: [
       "An assistant over the internal document base",
       "Sorting or drafting a flow that comes back every day",
