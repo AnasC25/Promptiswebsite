@@ -22,7 +22,7 @@ export const fr: Dictionary = {
     secondary: "Voir les réalisations",
   },
   facts: [
-    { value: "Casablanca", label: "Studio à Maarif" },
+    { value: "Morocco", label: "Casablanca" },
     { value: "9", label: "Métiers, une équipe" },
     { value: "3", label: "Façons de travailler" },
     { value: "4", label: "Langues" },

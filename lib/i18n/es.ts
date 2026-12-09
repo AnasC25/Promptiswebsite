@@ -14,7 +14,7 @@ export const es: Dictionary = {
     secondary: "Ver los proyectos",
   },
   facts: [
-    { value: "Casablanca", label: "Estudio en Maarif" },
+    { value: "Morocco", label: "Casablanca" },
     { value: "9", label: "Oficios, un equipo" },
     { value: "3", label: "Formas de trabajar" },
     { value: "4", label: "Idiomas" },

@@ -14,7 +14,7 @@ export const ar: Dictionary = {
     secondary: "شاهد الأعمال",
   },
   facts: [
-    { value: "الدار البيضاء", label: "استوديو في المعاريف" },
+    { value: "Morocco", label: "Casablanca" },
     { value: "9", label: "مجالات، فريق واحد" },
     { value: "3", label: "طرق عمل" },
     { value: "4", label: "لغات" },

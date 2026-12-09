@@ -36,9 +36,9 @@ async function Home({ params }: { params: Promise<Params> }) {
           </div>
           <dl className="mt-16 grid gap-8 border-t border-line/80 pt-8 sm:grid-cols-2 lg:grid-cols-4">
             {dict.facts.map((fact) => (
-              <div key={fact.label}>
+              <div key={fact.value}>
                 <dt className="text-[clamp(1.6rem,2.4vw,2.1rem)] leading-none tracking-tight">{fact.value}</dt>
-                <dd className="mt-2 text-sm text-muted">{fact.label}</dd>
+                {fact.label ? <dd className="mt-2 text-sm text-muted">{fact.label}</dd> : null}
               </div>
             ))}
           </dl>

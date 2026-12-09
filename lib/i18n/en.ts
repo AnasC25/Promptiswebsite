@@ -14,7 +14,7 @@ export const en: Dictionary = {
     secondary: "See the work",
   },
   facts: [
-    { value: "Casablanca", label: "Studio in Maarif" },
+    { value: "Morocco", label: "Casablanca" },
     { value: "9", label: "Practices, one team" },
     { value: "3", label: "Ways of working" },
     { value: "4", label: "Languages" },
