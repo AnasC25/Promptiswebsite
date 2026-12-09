@@ -17,7 +17,7 @@ export function Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   ];
 
   return (
-    <footer className="border-t border-line bg-white">
+    <footer className="border-t-4 border-accent bg-white">
       <Container className="grid gap-12 py-16 md:grid-cols-12">
         <div className="md:col-span-4">
           <Logo href={home} />

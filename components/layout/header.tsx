@@ -28,7 +28,7 @@ export function Header({ lang, items }: { lang: Locale; items: Item[] }) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-transparent bg-white/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-white/80 backdrop-blur-md">
       <Container className="flex h-[4.25rem] items-center justify-between gap-8">
         <Logo href={home} />
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
@@ -38,7 +38,7 @@ export function Header({ lang, items }: { lang: Locale; items: Item[] }) {
               href={item.href}
               className={cn(
                 "text-sm transition-colors",
-                isActive(pathname, item.href, home) ? "text-foreground" : "text-faint hover:text-foreground",
+                isActive(pathname, item.href, home) ? "text-accent" : "text-faint hover:text-accent",
               )}
               aria-current={isActive(pathname, item.href, home) ? "page" : undefined}
             >
@@ -90,7 +90,7 @@ function LanguageSwitch({ lang, pathname }: { lang: Locale; pathname: string }) 
             href={localizedPath(pathname, code)}
             hrefLang={code}
             lang={code}
-            className={cn(code === lang ? "text-foreground" : "text-faint hover:text-foreground")}
+            className={cn(code === lang ? "text-accent" : "text-faint hover:text-accent")}
             aria-current={code === lang ? "true" : undefined}
           >
             {code.toUpperCase()}

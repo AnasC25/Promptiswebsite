@@ -25,7 +25,7 @@ export function TechStack() {
   return (
     <ul className="mt-12 grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-3 lg:grid-cols-6">
       {tools.map((name) => (
-        <li key={name} className="flex min-h-36 flex-col items-center justify-center gap-3 bg-[#f7f8fb] px-3 py-6">
+        <li key={name} className="stack-cell flex min-h-36 flex-col items-center justify-center gap-3 px-3 py-6">
           <Mark name={name} />
           <span className="text-center text-sm text-[#1e2430]">{name}</span>
         </li>

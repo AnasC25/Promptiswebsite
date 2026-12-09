@@ -9,6 +9,8 @@
   --line: #e7e7e7;
   --accent: #0b7fe0;
   --accent-deep: #0868b8;
+  --cyan: #14b8c7;
+  --mint: #0e9f8e;
   --navy: #111111;
   --canvas: #ffffff;
 }
@@ -22,6 +24,8 @@
   --color-line: var(--line);
   --color-accent: var(--accent);
   --color-accent-deep: var(--accent-deep);
+  --color-cyan: var(--cyan);
+  --color-mint: var(--mint);
   --color-navy: var(--navy);
   --color-canvas: var(--canvas);
   --font-sans: var(--font-geist-sans);
@@ -59,10 +63,96 @@ html[dir="rtl"] body {
 }
 
 .hero-wash {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #eef7ff 0%, #ffffff 78%);
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(8px);
+  animation: drift 16s ease-in-out infinite;
+}
+
+.hero-orb-a {
+  top: -8rem;
+  right: -4rem;
+  width: 28rem;
+  height: 28rem;
+  background: radial-gradient(circle, rgba(11, 127, 224, 0.38), transparent 68%);
+}
+
+.hero-orb-b {
+  top: 2rem;
+  right: 22%;
+  width: 18rem;
+  height: 18rem;
+  background: radial-gradient(circle, rgba(20, 184, 199, 0.36), transparent 68%);
+  animation-delay: -6s;
+}
+
+.hero-orb-c {
+  bottom: -6rem;
+  left: -4rem;
+  width: 20rem;
+  height: 20rem;
+  background: radial-gradient(circle, rgba(14, 159, 142, 0.22), transparent 70%);
+  animation-delay: -11s;
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-28px, 18px, 0) scale(1.08);
+  }
+}
+
+.service-card {
+  border: 1px solid #e4eef8;
+  background: linear-gradient(180deg, #ffffff, #f7fbff);
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: transparent;
+  box-shadow: 0 18px 40px rgba(11, 127, 224, 0.14);
+}
+
+.stack-cell {
+  background: #f7f8fb;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.stack-cell:hover {
+  background: #ffffff;
+  transform: scale(1.03);
+}
+
+.cta-band {
   background:
-    radial-gradient(920px 560px at 88% -8%, rgba(11, 127, 224, 0.22), transparent 58%),
-    radial-gradient(640px 420px at 62% 0%, rgba(186, 224, 255, 0.55), transparent 52%),
-    linear-gradient(#ffffff, #ffffff);
+    radial-gradient(520px 220px at 92% 0%, rgba(94, 234, 212, 0.45), transparent 60%),
+    radial-gradient(420px 240px at 0% 100%, rgba(11, 127, 224, 0.45), transparent 55%),
+    linear-gradient(115deg, #075a9e 0%, #0b7fe0 52%, #1293b8 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-orb,
+  .service-card,
+  .stack-cell {
+    animation: none;
+    transition: none;
+  }
+
+  .service-card:hover,
+  .stack-cell:hover {
+    transform: none;
+  }
 }
 
 a.quiet-link {

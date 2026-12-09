@@ -4,7 +4,7 @@ import { clients } from "@/lib/data/clients";
 
 export function ClientLogos() {
   return (
-    <section className="border-b border-line" aria-label="Clients">
+    <section className="border-b border-line bg-[#f7fbff]" aria-label="Clients">
       <Container className="py-10">
         <ul className="grid grid-cols-2 items-center gap-x-8 gap-y-8 sm:grid-cols-4 lg:grid-cols-8">
           {clients.map((client) => (
