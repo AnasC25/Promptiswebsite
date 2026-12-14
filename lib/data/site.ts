@@ -7,6 +7,7 @@ export const site = {
   email: "contact@promptis.ma",
   phoneDisplay: "+212 6 49 637 696",
   phoneHref: "tel:+212649637696",
+  whatsappHref: "https://wa.me/212649637696",
   address: {
     street: "67 Rue Aziz Bellal, 2ème étage, n°3, Maarif",
     city: "Casablanca",

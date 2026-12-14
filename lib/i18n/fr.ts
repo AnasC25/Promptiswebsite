@@ -88,6 +88,10 @@ export const fr: Dictionary = {
     text: "Dites-nous ce que vous voulez transformer. Nous revenons avec une prochaine étape claire.",
     label: "Démarrer la conversation",
   },
+  whatsapp: {
+    label: "WhatsApp",
+    message: "Bonjour Promptis, je souhaite échanger sur un projet.",
+  },
   footer: {
     blurb: "Le partenaire digital des entreprises qui veulent vendre, opérer et grandir.",
     navigate: "Navigation",

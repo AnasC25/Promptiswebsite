@@ -44,6 +44,7 @@ export type Dictionary = {
   engagement: { eyebrow: string; title: string; text: string; models: { title: string; text: string; fit: string }[] };
   faq: { eyebrow: string; title: string; items: { question: string; answer: string }[] };
   cta: { title: string; text: string; label: string };
+  whatsapp: { label: string; message: string };
   footer: { blurb: string; navigate: string; services: string; contact: string };
   servicesPage: { eyebrow: string; title: string; text: string };
   serviceDetail: { back: string; changes: string; shows: string; technologies: string; quote: string; quoteText: string };

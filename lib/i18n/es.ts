@@ -64,6 +64,7 @@ export const es: Dictionary = {
     ],
   },
   cta: { title: "¿Listo para mover su actividad?", text: "Díganos qué quiere transformar. Volvemos con un siguiente paso claro.", label: "Empezar la conversación" },
+  whatsapp: { label: "WhatsApp", message: "Hola Promptis, me gustaría hablar de un proyecto." },
   footer: { blurb: "El socio digital de las empresas que quieren vender, operar y crecer.", navigate: "Navegación", services: "Servicios", contact: "Contacto" },
   servicesPage: { eyebrow: "Servicios", title: "Expertises pensadas para su negocio.", text: "Cada servicio es una palanca que Promptis entrega. Ábralo para el resultado, los casos de uso y las herramientas." },
   serviceDetail: { back: "Servicios", changes: "Qué cambia", shows: "Dónde aparece", technologies: "Tecnologías", quote: "Pedir un presupuesto", quoteText: "Díganos el resultado. Volvemos con el alcance, el orden y una forma de trabajar." },

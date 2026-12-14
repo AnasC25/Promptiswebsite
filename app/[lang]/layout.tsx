@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { WhatsAppButton } from "@/components/layout/whatsapp-button";
 import { locales, localeDir, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { assertLocale } from "@/lib/i18n/locale";
@@ -87,6 +88,7 @@ async function LangFrame({
         {children}
       </main>
       <Footer lang={lang} dict={dict} />
+      <WhatsAppButton label={dict.whatsapp.label} message={dict.whatsapp.message} />
     </>
   );
 }
