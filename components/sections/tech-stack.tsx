@@ -8,6 +8,10 @@ const tools = [
   "Odoo",
   "n8n",
   "Shopify",
+  "WordPress",
+  "WooCommerce",
+  "Magento",
+  "Webflow",
   "AWS",
   "Azure",
   "Docker",
@@ -101,6 +105,32 @@ function Mark({ name }: { name: (typeof tools)[number] }) {
       return (
         <svg viewBox="0 0 36 36" className={common} aria-hidden="true">
           <path d="M24.5 8.5 23 8c0-.4-.2-1.2-1.4-1.2h-.3C20.6 5.2 19.2 4 18 4c-.2 0-.5.1-.7.2-.8-1.1-1.8-1.6-2.8-1.6-3.4.1-5 4.3-5.5 6.4l-2.4.8c-.8.2-.8.3-.9 1.1L4.2 24.2 16 28l12.2-2.6s-3.4-16.2-3.7-16.9Zm-6.8-1.2c-.6.2-1.3.4-2 .6.4-1.5 1.1-2.2 1.7-2.5.2.6.3 1.3.3 1.9Zm-2.6.8c-.8.2-1.6.5-2.4.8.5-1.8 1.4-2.7 2.2-3 .1.7.2 1.5.2 2.2Zm-1.1-3.6c.4 0 .8.2 1.2.6-.7.4-1.6 1.3-2 3.2l-1.8.6c.6-2.2 2-4.4 2.6-4.4Z" fill="#95bf47" />
+        </svg>
+      );
+    case "WordPress":
+      return (
+        <svg viewBox="0 0 36 36" className={common} aria-hidden="true">
+          <circle cx="18" cy="18" r="14" fill="#21759b" />
+          <path d="M11.2 13.2h2.4l3.2 8.4 2.2-6.2 1.4 6.2 2.4-8.4h2.2L21.6 24h-2.6l-1.6-6.2L16 24h-2.6l-2.2-10.8Z" fill="#fff" />
+        </svg>
+      );
+    case "WooCommerce":
+      return (
+        <svg viewBox="0 0 36 36" className={common} aria-hidden="true">
+          <circle cx="18" cy="18" r="14" fill="#7f54b3" />
+          <path d="M11 15.5h3.2c1.6 0 2.6 1 2.6 2.4 0 1.5-1 2.5-2.7 2.5H13V24h-2v-8.5Zm2 3.4h1c.6 0 .9-.3.9-1s-.3-.9-.9-.9H13v1.9Zm4.2-3.4h2.1l2.2 5.6 2.2-5.6H26L22.6 24h-2.2l-3.2-8.5Z" fill="#fff" />
+        </svg>
+      );
+    case "Magento":
+      return (
+        <svg viewBox="0 0 36 36" className={common} aria-hidden="true">
+          <path d="M18 5 8 10.2v15.6L18 31l10-5.2V10.2L18 5Zm0 3.2 6.6 3.4v4.2L18 19.4l-6.6-3.6v-4.2L18 8.2Zm-6.6 9.2L18 21.2v6.4l-6.6-3.4v-6.8Zm13.2 0v6.8L18 27.6v-6.4l6.6-3.8Z" fill="#f26322" />
+        </svg>
+      );
+    case "Webflow":
+      return (
+        <svg viewBox="0 0 36 36" className={common} aria-hidden="true">
+          <path d="M6 12h7.2l1.6 6.4L16.6 12H22l-3.4 12h-4.6l-1.6-5.6L10.6 24H6.2L8.4 18 6 12Zm14.4 0H30l-2 3.6h-4.2l-.6-2-1 2H18.4l2-3.6Z" fill="#4353ff" />
         </svg>
       );
     case "AWS":
